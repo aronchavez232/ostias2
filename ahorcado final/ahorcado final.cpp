@@ -1,7 +1,7 @@
 // ESCUELA--UNIVERSIDAD POLITECNICA DE TULANCINGO
 // CARRERA--SISTEMAS ELECTRONICOS Y TELECOMUNICACIONES
 // MATERIA--PROGRAMACION ESTRUCTURADA
-// NOMBRE- uziel aron chavez samperio 
+// NOMBRE-UZIEL ARON CHAVEZ SAMPERIO
 // Programa principal: integra monito.h y diccionario.h con un limite de 7 fases
 
 #include "monito.h"

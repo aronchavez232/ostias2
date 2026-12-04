@@ -1,7 +1,7 @@
 //ESCUELA--UNIVERSIDAD POLITECNICA DE TULANCINGO
 //CARRERA--SISTEMAS ELECTRONICOS Y TELECOMUNICACIONES
 //MATERIA--PROGRAMACION ESTRUCTURADA
-//NOMBRE- uziel aron chavez samperio 
+//NOMBRE- UZIEL ARON CHAVEZ SAMPERIO 
 //despliegue de las fases del juego del ahorcado
 #include "despliegue.h"
 
