@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="diccionario.vcxproj" Id="614657cc-53a6-4ad4-a8fa-f60a6c48b8f7" />
-</Solution>
